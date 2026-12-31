@@ -39,7 +39,7 @@ jobs:
                  | tee pytest-coverage.txt
 
       - name: Post coverage comment
-        uses: MishaKav/pytest-coverage-comment@9516bf7f32a9229cf18d5e1717ae387c7154f279 # main
+        uses: MishaKav/pytest-coverage-comment@a255dd87cfff6302226bd9fc87f2bee34666817d # main
         if: github.event_name == 'pull_request'
         with:
           pytest-coverage-path: pytest-coverage.txt
@@ -52,7 +52,7 @@ jobs:
           report-only-changed-files: false
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: ./coverage.xml
           fail_ci_if_error: false
